@@ -34,7 +34,7 @@
             this.buttonSearch = new System.Windows.Forms.Button();
             this.flowLayoutPanel1 = new System.Windows.Forms.FlowLayoutPanel();
             this.labelID = new System.Windows.Forms.Label();
-            this.textBoxEnterIDorNAME = new System.Windows.Forms.TextBox();
+            this.txtId2 = new System.Windows.Forms.TextBox();
             this.panel1 = new System.Windows.Forms.Panel();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.flowLayoutPanel1.SuspendLayout();
@@ -67,6 +67,7 @@
             this.buttonback.TabIndex = 16;
             this.buttonback.Text = "Back";
             this.buttonback.UseVisualStyleBackColor = false;
+            this.buttonback.Click += new System.EventHandler(this.buttonback_Click_1);
             // 
             // buttonSearch
             // 
@@ -82,12 +83,13 @@
             this.buttonSearch.TabIndex = 15;
             this.buttonSearch.Text = "Search";
             this.buttonSearch.UseVisualStyleBackColor = false;
+            this.buttonSearch.Click += new System.EventHandler(this.buttonSearch_Click);
             // 
             // flowLayoutPanel1
             // 
             this.flowLayoutPanel1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.flowLayoutPanel1.Controls.Add(this.labelID);
-            this.flowLayoutPanel1.Controls.Add(this.textBoxEnterIDorNAME);
+            this.flowLayoutPanel1.Controls.Add(this.txtId2);
             this.flowLayoutPanel1.Location = new System.Drawing.Point(51, 197);
             this.flowLayoutPanel1.Name = "flowLayoutPanel1";
             this.flowLayoutPanel1.Size = new System.Drawing.Size(399, 62);
@@ -106,14 +108,14 @@
             this.labelID.TabIndex = 0;
             this.labelID.Text = "Enter ID or Name";
             // 
-            // textBoxEnterIDorNAME
+            // txtId2
             // 
-            this.textBoxEnterIDorNAME.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.textBoxEnterIDorNAME.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.textBoxEnterIDorNAME.Location = new System.Drawing.Point(3, 26);
-            this.textBoxEnterIDorNAME.Name = "textBoxEnterIDorNAME";
-            this.textBoxEnterIDorNAME.Size = new System.Drawing.Size(395, 25);
-            this.textBoxEnterIDorNAME.TabIndex = 1;
+            this.txtId2.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.txtId2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.txtId2.Location = new System.Drawing.Point(3, 26);
+            this.txtId2.Name = "txtId2";
+            this.txtId2.Size = new System.Drawing.Size(395, 25);
+            this.txtId2.TabIndex = 1;
             // 
             // panel1
             // 
@@ -166,7 +168,7 @@
         private System.Windows.Forms.Button buttonSearch;
         private System.Windows.Forms.FlowLayoutPanel flowLayoutPanel1;
         private System.Windows.Forms.Label labelID;
-        private System.Windows.Forms.TextBox textBoxEnterIDorNAME;
+        private System.Windows.Forms.TextBox txtId2;
         private System.Windows.Forms.Panel panel1;
         private System.Windows.Forms.PictureBox pictureBox1;
     }

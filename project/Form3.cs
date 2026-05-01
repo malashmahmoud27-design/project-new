@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
 using System.Drawing;
+using System.IO;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -23,29 +24,50 @@ namespace project
 
         }
 
+        // السطر ده بيخلي الملف يتحفظ في فولدر الـ Documents الخاص بالمستخدم
+        string path = "mobiels.txt";
+
         private void buttonSave_Click(object sender, EventArgs e)
         {
-            string id = textBoxID.Text;
-            string name = textBoxName.Text;
-            string brand = textBoxBrand.Text;
-            string price = textBoxprice.Text;
-
-            if (id == "" || name == "" || brand == "" || price == "")
+            // ✅ تحقق من البيانات
+            if (txtId.Text == "" || txtName.Text == "" || txtprice.Text == "" || txtBrand.Text == "")
             {
-                MessageBox.Show("من فضلك املى كل البيانات");
+                MessageBox.Show("املى كل البيانات");
                 return;
             }
 
-            string data = id + "," + name + "," + brand + "," + price;
+            // ✅ حفظ في الملف
+            StreamWriter writer = new StreamWriter(path, true);
 
-            System.IO.File.AppendAllText("mobiles.txt", data + Environment.NewLine);
+            writer.WriteLine(txtId.Text);
+            writer.WriteLine(txtName.Text);
+            writer.WriteLine(txtBrand.Text);
+            writer.WriteLine(txtprice.Text);
+            writer.WriteLine("-----");
 
-            MessageBox.Show("تم الحفظ ✅");
+            writer.Close();
 
-            textBoxID.Clear();
-            textBoxName.Clear();
-            textBoxBrand.Clear();
-            textBoxprice.Clear();
+            MessageBox.Show("تم الحفظ");
+
+            // تفريغ الحقول
+            txtId.Clear();
+            txtName.Clear();
+            txtBrand.Clear();
+            txtprice.Clear();
+        }
+
+        private void flowLayoutPanel1_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void buttonBack_Click(object sender, EventArgs e)
+        {
+            Form2 f2  = new Form2();  // يفتح شاشة الاختيارات
+            f2.Show();
+            this.Hide();              // يخفي الفورم الحالي
         }
     }
-}
+    }
+    
+

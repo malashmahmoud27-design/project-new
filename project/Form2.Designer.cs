@@ -29,7 +29,7 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form2));
-            this.buttonDeleteMobile = new System.Windows.Forms.Button();
+            this.btnExit = new System.Windows.Forms.Button();
             this.buttonSearchMobile = new System.Windows.Forms.Button();
             this.buttonAddMobile = new System.Windows.Forms.Button();
             this.buttonViewMobiles = new System.Windows.Forms.Button();
@@ -39,21 +39,21 @@
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
             // 
-            // buttonDeleteMobile
+            // btnExit
             // 
-            this.buttonDeleteMobile.BackColor = System.Drawing.Color.Red;
-            this.buttonDeleteMobile.FlatAppearance.BorderSize = 0;
-            this.buttonDeleteMobile.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.buttonDeleteMobile.Font = new System.Drawing.Font("Century Gothic", 12F);
-            this.buttonDeleteMobile.ForeColor = System.Drawing.Color.White;
-            this.buttonDeleteMobile.ImeMode = System.Windows.Forms.ImeMode.NoControl;
-            this.buttonDeleteMobile.Location = new System.Drawing.Point(46, 447);
-            this.buttonDeleteMobile.Name = "buttonDeleteMobile";
-            this.buttonDeleteMobile.Size = new System.Drawing.Size(374, 80);
-            this.buttonDeleteMobile.TabIndex = 17;
-            this.buttonDeleteMobile.Text = "Delete Mobile";
-            this.buttonDeleteMobile.UseVisualStyleBackColor = false;
-            this.buttonDeleteMobile.Click += new System.EventHandler(this.buttonDeleteMobile_Click);
+            this.btnExit.BackColor = System.Drawing.Color.Red;
+            this.btnExit.FlatAppearance.BorderSize = 0;
+            this.btnExit.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnExit.Font = new System.Drawing.Font("Century Gothic", 12F);
+            this.btnExit.ForeColor = System.Drawing.Color.White;
+            this.btnExit.ImeMode = System.Windows.Forms.ImeMode.NoControl;
+            this.btnExit.Location = new System.Drawing.Point(46, 447);
+            this.btnExit.Name = "btnExit";
+            this.btnExit.Size = new System.Drawing.Size(374, 80);
+            this.btnExit.TabIndex = 17;
+            this.btnExit.Text = "Exit";
+            this.btnExit.UseVisualStyleBackColor = false;
+            this.btnExit.Click += new System.EventHandler(this.btnExit_Click);
             // 
             // buttonSearchMobile
             // 
@@ -101,6 +101,7 @@
             this.buttonViewMobiles.TabIndex = 20;
             this.buttonViewMobiles.Text = "View Mobiles";
             this.buttonViewMobiles.UseVisualStyleBackColor = false;
+            this.buttonViewMobiles.Click += new System.EventHandler(this.buttonViewMobiles_Click);
             // 
             // panel1
             // 
@@ -131,7 +132,7 @@
             this.Controls.Add(this.buttonViewMobiles);
             this.Controls.Add(this.buttonAddMobile);
             this.Controls.Add(this.buttonSearchMobile);
-            this.Controls.Add(this.buttonDeleteMobile);
+            this.Controls.Add(this.btnExit);
             this.Font = new System.Drawing.Font("Century Gothic", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.Margin = new System.Windows.Forms.Padding(5, 4, 5, 4);
             this.Name = "Form2";
@@ -143,7 +144,7 @@
         }
 
         #endregion
-        private System.Windows.Forms.Button buttonDeleteMobile;
+        private System.Windows.Forms.Button btnExit;
         private System.Windows.Forms.Button buttonSearchMobile;
         private System.Windows.Forms.Button buttonAddMobile;
         private System.Windows.Forms.Button buttonViewMobiles;

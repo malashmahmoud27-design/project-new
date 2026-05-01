@@ -33,16 +33,16 @@
             this.label1 = new System.Windows.Forms.Label();
             this.flowLayoutPanel2 = new System.Windows.Forms.FlowLayoutPanel();
             this.labelName = new System.Windows.Forms.Label();
-            this.textBoxName = new System.Windows.Forms.TextBox();
+            this.txtName = new System.Windows.Forms.TextBox();
             this.flowLayoutPanel1 = new System.Windows.Forms.FlowLayoutPanel();
             this.labelID = new System.Windows.Forms.Label();
-            this.textBoxID = new System.Windows.Forms.TextBox();
+            this.txtId = new System.Windows.Forms.TextBox();
             this.flowLayoutPanel4 = new System.Windows.Forms.FlowLayoutPanel();
             this.labelprice = new System.Windows.Forms.Label();
-            this.textBoxprice = new System.Windows.Forms.TextBox();
+            this.txtprice = new System.Windows.Forms.TextBox();
             this.flowLayoutPanel3 = new System.Windows.Forms.FlowLayoutPanel();
             this.labelBrand = new System.Windows.Forms.Label();
-            this.textBoxBrand = new System.Windows.Forms.TextBox();
+            this.txtBrand = new System.Windows.Forms.TextBox();
             this.buttonBack = new System.Windows.Forms.Button();
             this.panel1 = new System.Windows.Forms.Panel();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
@@ -85,7 +85,7 @@
             // 
             this.flowLayoutPanel2.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.flowLayoutPanel2.Controls.Add(this.labelName);
-            this.flowLayoutPanel2.Controls.Add(this.textBoxName);
+            this.flowLayoutPanel2.Controls.Add(this.txtName);
             this.flowLayoutPanel2.Location = new System.Drawing.Point(22, 202);
             this.flowLayoutPanel2.Name = "flowLayoutPanel2";
             this.flowLayoutPanel2.Size = new System.Drawing.Size(358, 56);
@@ -104,24 +104,25 @@
             this.labelName.TabIndex = 0;
             this.labelName.Text = "Name";
             // 
-            // textBoxName
+            // txtName
             // 
-            this.textBoxName.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.textBoxName.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.textBoxName.Location = new System.Drawing.Point(3, 26);
-            this.textBoxName.Name = "textBoxName";
-            this.textBoxName.Size = new System.Drawing.Size(370, 25);
-            this.textBoxName.TabIndex = 1;
+            this.txtName.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.txtName.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.txtName.Location = new System.Drawing.Point(3, 26);
+            this.txtName.Name = "txtName";
+            this.txtName.Size = new System.Drawing.Size(370, 25);
+            this.txtName.TabIndex = 1;
             // 
             // flowLayoutPanel1
             // 
             this.flowLayoutPanel1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.flowLayoutPanel1.Controls.Add(this.labelID);
-            this.flowLayoutPanel1.Controls.Add(this.textBoxID);
+            this.flowLayoutPanel1.Controls.Add(this.txtId);
             this.flowLayoutPanel1.Location = new System.Drawing.Point(22, 109);
             this.flowLayoutPanel1.Name = "flowLayoutPanel1";
             this.flowLayoutPanel1.Size = new System.Drawing.Size(358, 56);
             this.flowLayoutPanel1.TabIndex = 14;
+            this.flowLayoutPanel1.Paint += new System.Windows.Forms.PaintEventHandler(this.flowLayoutPanel1_Paint);
             // 
             // labelID
             // 
@@ -136,20 +137,20 @@
             this.labelID.TabIndex = 0;
             this.labelID.Text = "ID";
             // 
-            // textBoxID
+            // txtId
             // 
-            this.textBoxID.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.textBoxID.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.textBoxID.Location = new System.Drawing.Point(3, 26);
-            this.textBoxID.Name = "textBoxID";
-            this.textBoxID.Size = new System.Drawing.Size(370, 25);
-            this.textBoxID.TabIndex = 1;
+            this.txtId.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.txtId.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.txtId.Location = new System.Drawing.Point(3, 26);
+            this.txtId.Name = "txtId";
+            this.txtId.Size = new System.Drawing.Size(370, 25);
+            this.txtId.TabIndex = 1;
             // 
             // flowLayoutPanel4
             // 
             this.flowLayoutPanel4.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.flowLayoutPanel4.Controls.Add(this.labelprice);
-            this.flowLayoutPanel4.Controls.Add(this.textBoxprice);
+            this.flowLayoutPanel4.Controls.Add(this.txtprice);
             this.flowLayoutPanel4.Location = new System.Drawing.Point(22, 388);
             this.flowLayoutPanel4.Name = "flowLayoutPanel4";
             this.flowLayoutPanel4.Size = new System.Drawing.Size(358, 56);
@@ -168,20 +169,20 @@
             this.labelprice.TabIndex = 0;
             this.labelprice.Text = "price";
             // 
-            // textBoxprice
+            // txtprice
             // 
-            this.textBoxprice.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.textBoxprice.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.textBoxprice.Location = new System.Drawing.Point(3, 26);
-            this.textBoxprice.Name = "textBoxprice";
-            this.textBoxprice.Size = new System.Drawing.Size(370, 25);
-            this.textBoxprice.TabIndex = 1;
+            this.txtprice.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.txtprice.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.txtprice.Location = new System.Drawing.Point(3, 26);
+            this.txtprice.Name = "txtprice";
+            this.txtprice.Size = new System.Drawing.Size(370, 25);
+            this.txtprice.TabIndex = 1;
             // 
             // flowLayoutPanel3
             // 
             this.flowLayoutPanel3.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.flowLayoutPanel3.Controls.Add(this.labelBrand);
-            this.flowLayoutPanel3.Controls.Add(this.textBoxBrand);
+            this.flowLayoutPanel3.Controls.Add(this.txtBrand);
             this.flowLayoutPanel3.Location = new System.Drawing.Point(22, 289);
             this.flowLayoutPanel3.Name = "flowLayoutPanel3";
             this.flowLayoutPanel3.Size = new System.Drawing.Size(358, 56);
@@ -200,14 +201,14 @@
             this.labelBrand.TabIndex = 0;
             this.labelBrand.Text = "Brand";
             // 
-            // textBoxBrand
+            // txtBrand
             // 
-            this.textBoxBrand.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.textBoxBrand.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.textBoxBrand.Location = new System.Drawing.Point(3, 26);
-            this.textBoxBrand.Name = "textBoxBrand";
-            this.textBoxBrand.Size = new System.Drawing.Size(395, 25);
-            this.textBoxBrand.TabIndex = 1;
+            this.txtBrand.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.txtBrand.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.txtBrand.Location = new System.Drawing.Point(3, 26);
+            this.txtBrand.Name = "txtBrand";
+            this.txtBrand.Size = new System.Drawing.Size(395, 25);
+            this.txtBrand.TabIndex = 1;
             // 
             // buttonBack
             // 
@@ -223,6 +224,7 @@
             this.buttonBack.TabIndex = 20;
             this.buttonBack.Text = "Back";
             this.buttonBack.UseVisualStyleBackColor = false;
+            this.buttonBack.Click += new System.EventHandler(this.buttonBack_Click);
             // 
             // panel1
             // 
@@ -283,16 +285,16 @@
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.FlowLayoutPanel flowLayoutPanel2;
         private System.Windows.Forms.Label labelName;
-        private System.Windows.Forms.TextBox textBoxName;
+        private System.Windows.Forms.TextBox txtName;
         private System.Windows.Forms.FlowLayoutPanel flowLayoutPanel1;
         private System.Windows.Forms.Label labelID;
-        private System.Windows.Forms.TextBox textBoxID;
+        private System.Windows.Forms.TextBox txtId;
         private System.Windows.Forms.FlowLayoutPanel flowLayoutPanel4;
         private System.Windows.Forms.Label labelprice;
-        private System.Windows.Forms.TextBox textBoxprice;
+        private System.Windows.Forms.TextBox txtprice;
         private System.Windows.Forms.FlowLayoutPanel flowLayoutPanel3;
         private System.Windows.Forms.Label labelBrand;
-        private System.Windows.Forms.TextBox textBoxBrand;
+        private System.Windows.Forms.TextBox txtBrand;
         private System.Windows.Forms.Button buttonBack;
         private System.Windows.Forms.Panel panel1;
         private System.Windows.Forms.PictureBox pictureBox1;
