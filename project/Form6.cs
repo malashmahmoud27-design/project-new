@@ -1,12 +1,5 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
 using System.IO;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 using System.Windows.Forms;
 
 namespace project
@@ -17,10 +10,10 @@ namespace project
         {
             InitializeComponent();
         }
-            
-            string path = "mobiels.txt";
 
-private void Form6_Load(object sender, EventArgs e)
+        string path = "mobiels.txt";
+
+        private void Form6_Load(object sender, EventArgs e)
         {
             if (!File.Exists(path))
             {
@@ -28,34 +21,51 @@ private void Form6_Load(object sender, EventArgs e)
                 return;
             }
 
-            StreamReader reader = new StreamReader(path);
+            // ====== 3. Array of Object ======
+            
+            Mobile[] mobilesList = new Mobile[100];
+            int count = 0; 
 
+            StreamReader reader = new StreamReader(path);
             string allData = "";
 
-            while (!reader.EndOfStream)
+            while (!reader.EndOfStream && count < 100)
             {
+                
                 string id = reader.ReadLine();
                 string name = reader.ReadLine();
                 string brand = reader.ReadLine();
                 string price = reader.ReadLine();
                 reader.ReadLine(); // -----
 
-                allData += "ID: " + id +
-                           "\r\nName: " + name +
-                           "\r\nBrand: " + brand +
-                           "\r\nPrice: " + price +
+                // تخزين البيانات جوه (Array of Object)
+                mobilesList[count] = new Mobile();
+                mobilesList[count].ID = id;
+                mobilesList[count].Name = name;
+                mobilesList[count].Brand = brand;
+                mobilesList[count].Price = price;
+
+                
+                allData += "ID: " + mobilesList[count].ID +
+                           "\r\nName: " + mobilesList[count].Name +
+                           "\r\nBrand: " + mobilesList[count].Brand +
+                           "\r\nPrice: " + mobilesList[count].Price +
                            "\r\n-----------------\r\n";
+
+                count++; // نزود العداد
             }
 
             reader.Close();
 
             txtView.Text = allData;
         }
-        
 
         private void textBox1_TextChanged(object sender, EventArgs e)
         {
+        }
 
+        private void richTextBox1_TextChanged(object sender, EventArgs e)
+        {
         }
     }
 }

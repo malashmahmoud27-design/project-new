@@ -104,9 +104,9 @@
             this.labelID.ImeMode = System.Windows.Forms.ImeMode.NoControl;
             this.labelID.Location = new System.Drawing.Point(3, 0);
             this.labelID.Name = "labelID";
-            this.labelID.Size = new System.Drawing.Size(174, 23);
+            this.labelID.Size = new System.Drawing.Size(89, 23);
             this.labelID.TabIndex = 0;
-            this.labelID.Text = "Enter ID or Name";
+            this.labelID.Text = "Enter ID ";
             // 
             // txtId2
             // 
