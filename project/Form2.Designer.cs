@@ -35,6 +35,8 @@
             this.buttonViewMobiles = new System.Windows.Forms.Button();
             this.panel1 = new System.Windows.Forms.Panel();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.btnMaintenance = new System.Windows.Forms.Button();
+            this.btnSales = new System.Windows.Forms.Button();
             this.panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
@@ -47,7 +49,7 @@
             this.btnExit.Font = new System.Drawing.Font("Century Gothic", 12F);
             this.btnExit.ForeColor = System.Drawing.Color.White;
             this.btnExit.ImeMode = System.Windows.Forms.ImeMode.NoControl;
-            this.btnExit.Location = new System.Drawing.Point(46, 447);
+            this.btnExit.Location = new System.Drawing.Point(46, 537);
             this.btnExit.Name = "btnExit";
             this.btnExit.Size = new System.Drawing.Size(374, 80);
             this.btnExit.TabIndex = 17;
@@ -63,7 +65,7 @@
             this.buttonSearchMobile.Font = new System.Drawing.Font("Century Gothic", 12F);
             this.buttonSearchMobile.ForeColor = System.Drawing.Color.White;
             this.buttonSearchMobile.ImeMode = System.Windows.Forms.ImeMode.NoControl;
-            this.buttonSearchMobile.Location = new System.Drawing.Point(46, 214);
+            this.buttonSearchMobile.Location = new System.Drawing.Point(46, 218);
             this.buttonSearchMobile.Name = "buttonSearchMobile";
             this.buttonSearchMobile.Size = new System.Drawing.Size(374, 80);
             this.buttonSearchMobile.TabIndex = 18;
@@ -79,7 +81,7 @@
             this.buttonAddMobile.Font = new System.Drawing.Font("Century Gothic", 12F);
             this.buttonAddMobile.ForeColor = System.Drawing.Color.White;
             this.buttonAddMobile.ImeMode = System.Windows.Forms.ImeMode.NoControl;
-            this.buttonAddMobile.Location = new System.Drawing.Point(46, 105);
+            this.buttonAddMobile.Location = new System.Drawing.Point(46, 113);
             this.buttonAddMobile.Name = "buttonAddMobile";
             this.buttonAddMobile.Size = new System.Drawing.Size(374, 80);
             this.buttonAddMobile.TabIndex = 19;
@@ -95,7 +97,7 @@
             this.buttonViewMobiles.Font = new System.Drawing.Font("Century Gothic", 12F);
             this.buttonViewMobiles.ForeColor = System.Drawing.Color.White;
             this.buttonViewMobiles.ImeMode = System.Windows.Forms.ImeMode.NoControl;
-            this.buttonViewMobiles.Location = new System.Drawing.Point(46, 331);
+            this.buttonViewMobiles.Location = new System.Drawing.Point(46, 324);
             this.buttonViewMobiles.Name = "buttonViewMobiles";
             this.buttonViewMobiles.Size = new System.Drawing.Size(374, 80);
             this.buttonViewMobiles.TabIndex = 20;
@@ -122,12 +124,34 @@
             this.pictureBox1.TabIndex = 0;
             this.pictureBox1.TabStop = false;
             // 
+            // btnMaintenance
+            // 
+            this.btnMaintenance.Location = new System.Drawing.Point(46, 22);
+            this.btnMaintenance.Name = "btnMaintenance";
+            this.btnMaintenance.Size = new System.Drawing.Size(374, 67);
+            this.btnMaintenance.TabIndex = 22;
+            this.btnMaintenance.Text = "Maintenance";
+            this.btnMaintenance.UseVisualStyleBackColor = true;
+            this.btnMaintenance.Click += new System.EventHandler(this.btnMaintenance_Click);
+            // 
+            // btnSales
+            // 
+            this.btnSales.Location = new System.Drawing.Point(46, 440);
+            this.btnSales.Name = "btnSales";
+            this.btnSales.Size = new System.Drawing.Size(374, 65);
+            this.btnSales.TabIndex = 23;
+            this.btnSales.Text = "Sales Management";
+            this.btnSales.UseVisualStyleBackColor = true;
+            this.btnSales.Click += new System.EventHandler(this.btnSales_Click);
+            // 
             // Form2
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(12F, 23F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
             this.ClientSize = new System.Drawing.Size(1020, 617);
+            this.Controls.Add(this.btnSales);
+            this.Controls.Add(this.btnMaintenance);
             this.Controls.Add(this.panel1);
             this.Controls.Add(this.buttonViewMobiles);
             this.Controls.Add(this.buttonAddMobile);
@@ -150,5 +174,7 @@
         private System.Windows.Forms.Button buttonViewMobiles;
         private System.Windows.Forms.Panel panel1;
         private System.Windows.Forms.PictureBox pictureBox1;
+        private System.Windows.Forms.Button btnMaintenance;
+        private System.Windows.Forms.Button btnSales;
     }
 }

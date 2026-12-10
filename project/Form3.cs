@@ -4,7 +4,7 @@ using System.Windows.Forms;
 
 namespace project
 {
-    
+
     public partial class Form3 : Form
     {
         public Form3()
@@ -26,13 +26,13 @@ namespace project
                 return;
             }
 
-            
+
             Mobile myMobile = new Mobile();
             myMobile.ID = txtId.Text;
             myMobile.Name = txtName.Text;
             myMobile.Brand = txtBrand.Text;
             myMobile.Price = txtprice.Text;
-            myMobile.Condition = MobileCondition.New; 
+            myMobile.Condition = MobileCondition.New;
 
             // الحفظ في الملف 
             StreamWriter writer = new StreamWriter(path, true);
@@ -64,25 +64,9 @@ namespace project
             this.Hide();
         }
     }
+}
 
     
    
-    public enum MobileCondition
-    {
-        New,
-        Used
-    }
-
     
-    
-    public class Mobile
-    {
-        public string ID { get; set; }
-        public string Name { get; set; }
-        public string Brand { get; set; }
-        public string Price { get; set; }
-        public MobileCondition Condition { get; set; }
-    }
-}
-
 
